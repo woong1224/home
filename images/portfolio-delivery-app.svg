@@ -1,0 +1,99 @@
+<svg width="400" height="300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="delivery-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fef3c7;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#fde68a;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="phone-frame" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1e293b;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#334155;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="400" height="300" fill="url(#delivery-bg)"/>
+  
+  <!-- Phone Frame -->
+  <rect x="150" y="50" width="100" height="200" fill="url(#phone-frame)" rx="15"/>
+  <rect x="155" y="55" width="90" height="190" fill="white" rx="10"/>
+  
+  <!-- App Header -->
+  <rect x="155" y="55" width="90" height="40" fill="#f59e0b" rx="10"/>
+  <text x="200" y="75" text-anchor="middle" fill="white" font-size="12" font-weight="bold">배달</text>
+  <circle cx="220" cy="75" r="8" fill="white"/>
+  <text x="220" y="79" text-anchor="middle" fill="#f59e0b" font-size="10">🚚</text>
+  
+  <!-- Map View -->
+  <rect x="160" y="105" width="80" height="60" fill="#f3f4f6" rx="5"/>
+  <rect x="165" y="110" width="70" height="50" fill="#e5e7eb" rx="3"/>
+  
+  <!-- Map Elements -->
+  <rect x="170" y="115" width="10" height="10" fill="#10b981" rx="2"/>
+  <rect x="185" y="120" width="8" height="8" fill="#3b82f6" rx="2"/>
+  <rect x="200" y="125" width="12" height="12" fill="#f59e0b" rx="2"/>
+  <rect x="220" y="130" width="10" height="10" fill="#ef4444" rx="2"/>
+  <rect x="235" y="115" width="8" height="8" fill="#8b5cf6" rx="2"/>
+  
+  <!-- Route Line -->
+  <line x1="175" y1="120" x2="189" y2="124" stroke="#f59e0b" stroke-width="2"/>
+  <line x1="189" y1="124" x2="206" y2="131" stroke="#f59e0b" stroke-width="2"/>
+  <line x1="206" y1="131" x2="225" y2="135" stroke="#f59e0b" stroke-width="2"/>
+  <line x1="225" y1="135" x2="239" y2="119" stroke="#f59e0b" stroke-width="2"/>
+  
+  <!-- Order List -->
+  <rect x="160" y="175" width="80" height="60" fill="white" rx="5"/>
+  <rect x="165" y="180" width="70" height="12" fill="#f3f4f6" rx="2"/>
+  <rect x="165" y="195" width="70" height="12" fill="#f3f4f6" rx="2"/>
+  <rect x="165" y="210" width="70" height="12" fill="#f3f4f6" rx="2"/>
+  <rect x="165" y="225" width="70" height="12" fill="#f3f4f6" rx="2"/>
+  
+  <!-- Order Items -->
+  <rect x="170" y="183" width="8" height="6" fill="#f59e0b" rx="1"/>
+  <rect x="185" y="183" width="40" height="6" fill="#374151" rx="1"/>
+  <rect x="170" y="198" width="8" height="6" fill="#f59e0b" rx="1"/>
+  <rect x="185" y="198" width="40" height="6" fill="#374151" rx="1"/>
+  <rect x="170" y="213" width="8" height="6" fill="#f59e0b" rx="1"/>
+  <rect x="185" y="213" width="40" height="6" fill="#374151" rx="1"/>
+  <rect x="170" y="228" width="8" height="6" fill="#f59e0b" rx="1"/>
+  <rect x="185" y="228" width="40" height="6" fill="#374151" rx="1"/>
+  
+  <!-- Bottom Navigation -->
+  <rect x="155" y="240" width="90" height="15" fill="#1e293b" rx="5"/>
+  <circle cx="170" cy="247" r="3" fill="#f59e0b"/>
+  <circle cx="185" cy="247" r="3" fill="#64748b"/>
+  <circle cx="200" cy="247" r="3" fill="#64748b"/>
+  <circle cx="215" cy="247" r="3" fill="#64748b"/>
+  <circle cx="230" cy="247" r="3" fill="#64748b"/>
+  
+  <!-- Delivery Icons -->
+  <rect x="50" y="100" width="80" height="60" fill="white" rx="10" stroke="#f59e0b" stroke-width="2"/>
+  <circle cx="90" cy="120" r="8" fill="#f59e0b"/>
+  <text x="90" y="125" text-anchor="middle" fill="white" font-size="12">🚚</text>
+  <rect x="70" y="135" width="40" height="4" fill="#374151" rx="2"/>
+  <rect x="70" y="142" width="30" height="4" fill="#64748b" rx="2"/>
+  
+  <rect x="270" y="100" width="80" height="60" fill="white" rx="10" stroke="#f59e0b" stroke-width="2"/>
+  <circle cx="310" cy="120" r="8" fill="#f59e0b"/>
+  <text x="310" y="125" text-anchor="middle" fill="white" font-size="12">📦</text>
+  <rect x="290" y="135" width="40" height="4" fill="#374151" rx="2"/>
+  <rect x="290" y="142" width="30" height="4" fill="#64748b" rx="2"/>
+  
+  <!-- Status Bar -->
+  <rect x="50" y="180" width="300" height="80" fill="white" rx="10"/>
+  <rect x="60" y="190" width="280" height="20" fill="#f3f4f6" rx="5"/>
+  <rect x="70" y="195" width="60" height="10" fill="#f59e0b" rx="5"/>
+  <rect x="140" y="195" width="60" height="10" fill="#e5e7eb" rx="5"/>
+  <rect x="210" y="195" width="60" height="10" fill="#e5e7eb" rx="5"/>
+  <rect x="280" y="195" width="40" height="10" fill="#e5e7eb" rx="5"/>
+  
+  <!-- Delivery Progress -->
+  <rect x="60" y="220" width="280" height="30" fill="#fef3c7" rx="5"/>
+  <rect x="70" y="225" width="80" height="20" fill="#f59e0b" rx="5"/>
+  <rect x="160" y="225" width="80" height="20" fill="#fde68a" rx="5"/>
+  <rect x="250" y="225" width="80" height="20" fill="#fef3c7" rx="5"/>
+  
+  <!-- Progress Labels -->
+  <text x="110" y="238" text-anchor="middle" fill="white" font-size="8" font-weight="bold">주문</text>
+  <text x="200" y="238" text-anchor="middle" fill="#92400e" font-size="8" font-weight="bold">배송중</text>
+  <text x="290" y="238" text-anchor="middle" fill="#92400e" font-size="8">완료</text>
+</svg> 
